@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Agesto — Creative Digital Agency</title>
+<meta name="description" content="Agesto — Product Development • Digital Marketing • Web Development • UI/UX Design" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="nav-bar">
+        <div class="brand" aria-hidden="true">
+          <div class="logo">AG</div>
+          <div>
+            <h1 style="font-size:14px;margin:0">Agesto</h1>
+            <div style="font-size:12px;color:var(--muted)">Creative Digital Agency</div>
+          </div>
+        </div>
+
+        <nav class="desktop" id="mainNav" aria-label="Main navigation">
+          <a href="#home">Home</a>
+          <a href="#services">Services</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#process">Process</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#contact" class="cta">Let's talk</a>
+        </nav>
+
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <!-- HERO -->
+  <main>
+    <section id="home" class="container hero">
+      <div class="hero-left">
+        <div class="pill">Product Development • UI/UX • Web • Marketing</div>
+        <h1>We design digital products that people love and scale beautifully</h1>
+        <p class="lead">Agesto helps startups and growth-stage teams build product-market fit through smart design, engineering and marketing.</p>
+
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#contact">Start a project</a>
+          <a class="btn btn-outline" href="#portfolio">See work</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat"><div style="width:46px;height:46px;border-radius:10px;background:rgba(255,255,255,0.03);display:grid;place-items:center">🏆</div>
+            <div style="margin-left:6px"><div style="font-weight:800">120+</div><div style="color:var(--muted);font-size:13px">Projects delivered</div></div>
+          </div>
+
+          <div class="stat"><div style="width:46px;height:46px;border-radius:10px;background:rgba(255,255,255,0.03);display:grid;place-items:center">🕒</div>
+            <div style="margin-left:6px"><div style="font-weight:800">5y</div><div style="color:var(--muted);font-size:13px">Avg partnership</div></div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-hidden="true">
+        <h3 style="margin-top:0">Featured service</h3>
+        <p style="color:var(--muted);margin-bottom:12px">End-to-end product development from concept to launch.</p>
+        <div style="display:flex;gap:10px;align-items:center;justify-content:space-between">
+          <div>
+            <div style="color:var(--muted);font-size:13px">Scope</div>
+            <div style="font-weight:700">Prototyping • MVP build • Design system</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+<!-- SERVICES -->
+<section id="services" class="container reveal">
+  <h2>Our Services</h2>
+  <p class="sub">We blend strategy, design and engineering to ship digital products.</p>
+  <div class="services-grid">
+    <article class="service">
+      <div class="icon">💡</div>
+      <h3>Product Development</h3>
+      <p style="color:var(--muted)">
+        From discovery and prototyping to scalable systems — we deliver production-ready products.
+      </p>
+    </article>
+    <article class="service">
+      <div class="icon">📣</div>
+      <h3>Digital Marketing</h3>
+      <p style="color:var(--muted)">
+        Data-driven campaigns, performance ads and content strategies to grow conversions.
+      </p>
+    </article>
+    <article class="service">
+      <div class="icon">💻</div>
+      <h3>Web Development</h3>
+      <p style="color:var(--muted)">
+        Responsive, accessible websites and web apps using modern frameworks and clean architecture.
+      </p>
+    </article>
+    <article class="service">
+      <div class="icon">🎨</div>
+      <h3>UI / UX Design</h3>
+      <p style="color:var(--muted)">
+        User-centered design, prototypes and design systems that make products delightful.
+      </p>
+    </article>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="container reveal">
+  <h2>Portfolio</h2>
+  <p class="sub">Selected case studies — product design & web builds.</p>
+  <div class="portfolio-grid">
+    <article class="work" tabindex="0"
+      style="background-image: linear-gradient(180deg, rgba(124,58,237,0.12), transparent), url('https://picsum.photos/seed/mp/900/600');"
+      data-title="MarketPro" data-desc="SaaS Dashboard">
+      <div class="meta">
+        <div style="font-weight:800">MarketPro</div>
+        <div style="color:var(--muted); font-size:13px">SaaS Dashboard</div>
+        <button class="overlay-btn" onclick="openCase(event,'MarketPro')">View case</button>
+      </div>
+    </article>
+
+    <article class="work" tabindex="0"
+      style="background-image: linear-gradient(180deg, rgba(6,182,212,0.08), transparent), url('https://picsum.photos/seed/ns/900/600');"
+      data-title="Nova Shop" data-desc="E-commerce">
+      <div class="meta">
+        <div style="font-weight:800">Nova Shop</div>
+        <div style="color:var(--muted); font-size:13px">E-commerce</div>
+        <button class="overlay-btn" onclick="openCase(event,'Nova Shop')">View case</button>
+      </div>
+    </article>
+
+    <article class="work" tabindex="0"
+      style="background-image: linear-gradient(180deg, rgba(124,58,237,0.06), transparent), url('https://picsum.photos/seed/ba/900/600');"
+      data-title="Beacon" data-desc="Mobile UX">
+      <div class="meta">
+        <div style="font-weight:800">Beacon</div>
+        <div style="color:var(--muted); font-size:13px">Mobile UX</div>
+        <button class="overlay-btn" onclick="openCase(event,'Beacon')">View case</button>
+      </div>
+    </article>
+
+    <article class="work" tabindex="0"
+      style="background-image: linear-gradient(180deg, rgba(6,182,212,0.06), transparent), url('https://picsum.photos/seed/pm/900/600');"
+      data-title="Pulse Media" data-desc="Marketing">
+      <div class="meta">
+        <div style="font-weight:800">Pulse Media</div>
+        <div style="color:var(--muted); font-size:13px">Marketing</div>
+        <button class="overlay-btn" onclick="openCase(event,'Pulse Media')">View case</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process" class="container reveal">
+  <h2>How we work</h2>
+  <p class="sub">A simple, effective process we follow on every engagement.</p>
+  <div class="process-line">
+    <div class="step">
+      <div class="num">1</div>
+      <h4>Discover</h4>
+      <p style="color:var(--muted)">Research, workshops, and goal alignment.</p>
+    </div>
+    <div class="step">
+      <div class="num">2</div>
+      <h4>Design</h4>
+      <p style="color:var(--muted)">Wireframes, prototypes and user testing.</p>
+    </div>
+    <div class="step">
+      <div class="num">3</div>
+      <h4>Build</h4>
+      <p style="color:var(--muted)">Engineering, QA, and continuous delivery.</p>
+    </div>
+    <div class="step">
+      <div class="num">4</div>
+      <h4>Grow</h4>
+      <p style="color:var(--muted)">Marketing, analytics and ongoing optimizations.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS CARDS -->
+<section id="testimonials" class="container reveal">
+  <h2>What clients say</h2>
+  <div class="testi-cards">
+    <div class="testi-card">
+      <p>“Agesto turned our idea into a launch-ready product in record time. Great communication and craft.”</p>
+      <div class="testi-footer">
+        <strong>Priya R.</strong><span style="color:var(--muted)"> — Founder, Nova</span>
+      </div>
+    </div>
+
+    <div class="testi-card">
+      <p>“Campaign performance doubled within two months. Creative and data-driven team.”</p>
+      <div class="testi-footer">
+        <strong>Rahul S.</strong><span style="color:var(--muted)"> — CMO, Pulse Media</span>
+      </div>
+    </div>
+
+    <div class="testi-card">
+      <p>“User testing insights were incredibly actionable — our onboarding retention improved significantly.”</p>
+      <div class="testi-footer">
+        <strong>Megha L.</strong><span style="color:var(--muted)"> — Product Lead, Beacon</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="container reveal">
+  <h2>Contact</h2>
+  <p class="sub">Tell us about your project — we usually reply within 1–2 business days.</p>
+  <div class="contact-grid">
+    <form id="contactForm" class="form-grid" novalidate>
+      <input name="name" placeholder="Your name" required />
+      <input name="email" type="email" placeholder="Email address" required />
+      <input name="company" placeholder="Company (optional)" />
+      <select name="service" aria-label="Service">
+        <option>Product Development</option>
+        <option>Digital Marketing</option>
+        <option>Web Development</option>
+        <option>UI/UX Design</option>
+      </select>
+      <textarea name="message" placeholder="Describe your project" class="full" required></textarea>
+      <div class="form-actions full" style="margin-top:6px">
+        <div class="note">No spam — just a quick chat.</div>
+        <button class="send-btn" type="submit">Send message</button>
+      </div>
+      <div id="formAlert" class="full"
+        style="display:none;margin-top:8px;padding:10px;border-radius:8px;background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#fff">
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="brand-inline">
+        <div class="logo">AG</div>
+        <div>
+          <strong style="color:#fff">Agesto</strong>
+          <div style="color:var(--muted);font-size:13px">Creative Digital Agency</div>
+        </div>
+      </div>
+      <div style="margin-top:12px;color:var(--muted)">123 Digital Ave, Pune • hello@agesto.co</div>
+    </div>
+    <div class="quick-links">
+      <strong style="color:#fff">Quick links</strong>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div>
+      <strong style="color:#fff">Follow</strong>
+      <div class="socials" style="margin-top:8px">
+        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="#" aria-label="Dribbble">dr</a>
+        <a href="#" aria-label="Twitter">tw</a>
+      </div>
+      <div class="copyright">© <span id="year"></span></div>
+    </div>
+  </div>
+</footer>
+
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
